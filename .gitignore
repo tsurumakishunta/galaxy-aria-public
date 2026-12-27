@@ -1,7 +1,12 @@
 /*
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/README.en.md
+!/docs/
+/docs/*
+!/docs/.nojekyll
+!/docs/index.html
 !/media/
 /media/*
 !/media/title.jpg

@@ -1,12 +1,20 @@
 # GALAXY ARIA ― 星海の旋律 ―
 
-[English](README.en.md)　·　[紹介映像をダウンロード（40秒・フルHD・音声あり）](https://github.com/tsurumakishunta/galaxy-aria-public/raw/refs/heads/main/media/galaxy-aria.mp4)
+**[▶ ブラウザでプレイ](https://tsurumakishunta.github.io/galaxy-aria-public/)**　·　[紹介映像をダウンロード（40秒・フルHD・音声あり）](https://github.com/tsurumakishunta/galaxy-aria-public/raw/refs/heads/main/media/galaxy-aria.mp4)　·　[English](README.en.md)
 
-![惑星の夜明けを背に、母艦アステリアの戦闘機5機が編隊飛行するタイトル画面](media/title.jpg)
+[![惑星の夜明けを背に、母艦アステリアの戦闘機5機が編隊飛行するタイトル画面](media/title.jpg)](https://tsurumakishunta.github.io/galaxy-aria-public/)
 
 **敵母艦まで30 km。前衛を抜けた重攻撃機が、味方の母艦に向かっている。**
 
 『GALAXY ARIA』は、母艦アステリアと5機の戦闘機を指揮し、その戦いをリアルタイムで観戦する3D宇宙戦闘シミュレーションです。部隊に交戦を任せることも、戦術マップから一機を選んで集中攻撃を指示することもできます。
+
+## 遊び方
+
+WebGL 2 対応の Chrome または Edge で[ゲームを開き](https://tsurumakishunta.github.io/galaxy-aria-public/)、**作戦開始** を選ぶと自動で戦闘が進みます。インストールやログインは不要です。
+
+- **S** で音のオン・オフを切り替えます。起動時は消音です。
+- **M** で戦術マップを開きます。敵をクリックすると集中攻撃を指示できます。
+- **Space** で一時停止・再開します。
 
 ## 迎撃に戻すか、攻め続けるか
 
@@ -36,4 +44,4 @@
 
 1人用 · Webブラウザ · 全3作戦
 
-このリポジトリでは作品の紹介映像とスクリーンショットを公開しています。ゲーム本体とソースコードは非公開です。
+このリポジトリにはブラウザ用の配布版、紹介映像、スクリーンショットを掲載しています。開発用ソースコードと開発履歴は非公開です。

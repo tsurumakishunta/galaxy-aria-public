@@ -1,12 +1,20 @@
 # GALAXY ARIA
 
-[日本語](README.md) · [Download the trailer (40 seconds, 1080p, sound on)](https://github.com/tsurumakishunta/galaxy-aria-public/raw/refs/heads/main/media/galaxy-aria.mp4)
+**[▶ Play in your browser](https://tsurumakishunta.github.io/galaxy-aria-public/)** · [Download the trailer (40 seconds, 1080p, sound on)](https://github.com/tsurumakishunta/galaxy-aria-public/raw/refs/heads/main/media/galaxy-aria.mp4) · [日本語](README.md)
 
-![Five fighters fly in formation above a planet at sunrise on the Galaxy Aria title screen](media/title.jpg)
+[![Five fighters fly in formation above a planet at sunrise on the Galaxy Aria title screen](media/title.jpg)](https://tsurumakishunta.github.io/galaxy-aria-public/)
 
 **The enemy carrier is 30 km away. A heavy fighter has slipped past your front line and is heading straight for your own carrier.**
 
 *Galaxy Aria* is a real-time 3D space combat simulation. Command the carrier Asteria and its five fighters, then watch the battle unfold. Let the squadron choose its targets or pick one on the tactical map to concentrate fire.
+
+## How to play
+
+[Open the game](https://tsurumakishunta.github.io/galaxy-aria-public/) in Chrome or Edge with WebGL 2 enabled. Select **作戦開始** (Start operation) to begin an automatic battle. The game interface is in Japanese. No sign-in or installation is required.
+
+- Press **S** to toggle sound. The game starts muted.
+- Press **M** to open the tactical map. Click an enemy to focus fire.
+- Press **Space** to pause or resume.
 
 ## Turn back or press the attack?
 
@@ -36,4 +44,4 @@ Landing hits and taking damage charge each ship’s special ability. The automat
 
 Single player · Browser-based · Three operations
 
-This repository showcases gameplay footage and screenshots. The game and its source code are private.
+This repository contains the browser build, trailer and screenshots. The development source files and their history are private.
