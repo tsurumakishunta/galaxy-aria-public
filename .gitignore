@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/media/
+/media/*
+!/media/title.jpg
+!/media/tactical.jpg
+!/media/intercept.jpg
+!/media/laser.jpg
+!/media/repair.jpg
+!/media/salvo.gif
+!/media/galaxy-aria.mp4
