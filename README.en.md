@@ -12,7 +12,8 @@
 
 [Open the game](https://tsurumakishunta.github.io/galaxy-aria-public/) in Chrome or Edge with WebGL 2 enabled. Select **作戦開始** (Start operation) to begin an automatic battle. The game interface is in Japanese. No sign-in or installation is required.
 
-- Press **S** to toggle sound. The game starts muted.
+- Press **O** to adjust the orchestral music (BGM) and sound effects (SE) separately. Both start muted on your first visit.
+- Press **S** to toggle sound. Unmuting restores your previous mix.
 - Press **M** to open the tactical map. Click an enemy to focus fire.
 - Press **Space** to pause or resume.
 
